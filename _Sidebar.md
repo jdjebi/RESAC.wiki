@@ -1,4 +1,4 @@
 # RESAC WIKI
 
-[🏠 Introduction](https://github.com/jdjebi/RESAC/wiki)
+[🏠 Général](https://github.com/jdjebi/RESAC/wiki)
 
