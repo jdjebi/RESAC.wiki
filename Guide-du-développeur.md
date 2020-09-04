@@ -6,10 +6,9 @@ Le guide abordera points suivant :
 
 * Fichiers statiques
 * Templates
-* Routes
 * Controllers
-* Middlewares
 * Routes
+* *Middlewares (en redaction)*
 
 ## Fichiers statiques
 
@@ -52,5 +51,69 @@ Si vous voulez créer un template pour l'application principale, assurer vous de
 
 *NB: Nous vous recommandons de créer un dossier pour contenir votre template et ses partitions*
 
+## Controllers
 
+Ceci est un exemple de controller pour l'affichage d'une page :
 
+```php
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Http\Controllers\Controller;
+
+class PageController extends Controller
+{
+
+    public function page()
+    {
+
+      $user =  UserAuth();
+    
+      $title = "Titre page"; // Optionel
+
+      return view('app.page',[
+        '$user' => $user,
+        '$title' => $title, // Optionel
+      ]);
+
+    }
+
+}
+
+?>
+
+```
+
+## Routes
+
+Structure générale des routes :
+
+```php
+<?php
+
+Route::middleware("guest")->group(function(){
+ // Uniquement pour les utilisateurs non connectés
+});
+
+/* Application */
+Route::middleware("auth")->group(function(){
+ // Uniquement pour les utilisateurs connectés
+});
+
+Route::get('/deconnexion','AuthController@logout')->name('logout'); // Toujours accéssible
+
+/* Administration */
+Route::namespace('admin')->group(function () {
+  Route::name('admin.')->group(function () {
+    Route::middleware('admin.login')->group(function (){
+      // Uniquement pour les administrateurs
+    });
+  });
+});
+
+```
+
+***
+
+*Le guide est toujours en cours de rédaction cependant toutes remarques ou suggestions sont les biens venues*
