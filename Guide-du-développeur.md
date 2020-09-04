@@ -1,1 +1,1 @@
-# Guide du développeur
+Le guide du développeur a pour objectif de standariser les pratiques de l'ensemble des développeurs de RESAC au travers de la compréhension de la structure actuelle du projet. Il s'agit simplement d'un ensemble de recommandations, vous pouvez très bien adopter l'approche qui vous convient. Cependant, si celle-ci n'est pas en accord avec la direction des sources du projet alors des corrections devront d'être effectuée.
