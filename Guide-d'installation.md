@@ -1,12 +1,12 @@
 # RESAC- Guide d'installation
 
-## 🏁 Pré-requis
+## 🏁 Prérequis
 
 Consulter la page de la [Généralité](https://github.com/jdjebi/RESAC/wiki) pour avoir une idée générale sur le fonctionnement de RESAC et sur les technologies utilisées.
 
-Pour installer RESAC il est impératif d'avoir:
+Pour installer RESAC il est impératif d’avoir :
 
-* Un environnement de dévéloppement PHP intégrant:
+* Un environnement de développement PHP intégrant :
   * Un SBGD MySQL
   * PHP >= 7.2.5
 
@@ -14,7 +14,7 @@ Pour installer RESAC il est impératif d'avoir:
 
 * [NodeJS](https://nodejs.org/en/) - Pour le serveur CDN
 
-**NB: Nous récommandons l'utilisation de [Laragon](https://laragon.org/) (avec PhpMyAdmin) ou [WampServer](https://www.wampserver.com/) comme environnement de dévéloppement PHP.**
+**NB: Nous recommandons l'utilisation de [Laragon](https://laragon.org/) (avec PhpMyAdmin) ou [WampServer](https://www.wampserver.com/) comme environnement de développement PHP.**
 
 ## Installation & configuration
 1. Serveur PHP - RESAC 
@@ -33,7 +33,7 @@ cd RESAC
 .
 ├── RESAC              # Dossier du projet
 │   ├── RESAC          # Dossier du serveur web     
-│   └── RESAc CDN      # Dossier du serveur CDN
+│   └── RESAC-CDN      # Dossier du serveur CDN
 └── ...
 ```
 
@@ -43,7 +43,10 @@ Placer vous dans le dossier parent du projet puis exécuter la commande
 ```
 git clone https://github.com/jdjebi/RESAC.git
 ```
-Une fois le téléchargement terminé, installer les depédances PHP
+
+**NB: Eviter de travailler sur la branche `master` car c'est elle qui est utilisée pour les déploiements. Assurer vous donc de travailler sur une branche.**
+
+Une fois le téléchargement terminé, installer les dépendances PHP
 ```
 cd RESAC
 composer install
@@ -52,7 +55,7 @@ Passons à la configuration.
 
 #### Configuration
 
-1. Créer une base de données et importer y le fichier `database/local_database/db_v1.sql`. En effet, pour des raisons de conformité entre les différentes branches du projet et pour eviter les erreurs de migrations, n'utilisez pas la commande `php artisan migrate` avant d'avoir importer le fichier de la base de données.
+1. Créer une base de données et importer y le fichier `database/local_database/db_v1.sql`. En effet, pour des raisons de conformité entre les différentes branches du projet et pour eviter les erreurs de migrations, n'utilisez pas la commande `php artisan migrate` avant d'avoir importé le fichier de la base de données.
 
 2. Créer un fichier `.env` à partir du fichier `.env.example` (vous pouvez simplement le renommer)
 
@@ -74,17 +77,17 @@ MAIL_PASSWORD=
 NB: Vous pouvez ignorer les autres configurations. Elles ne sont pas toutes indispensables pour lancer le serveur.
 
 #### Lancement du serveur
-La configuration étant terminée vous pouvez démarrer le serveur web en lançant la commande ci-dessous:
+La configuration étant terminée vous pouvez démarrer le serveur web en lançant la commande ci-dessous :
 
 ```
 php artisan serve
 ```
 
-Si tout c'est bien passé, alors vous devriez avoir accès à la page d'accueil ici [http://127.0.0.1:8000/](http://127.0.0.1:8000/). En cas de problème, vérifiez les configurations de la base données et assurez vous que le fichier de la base de données a bien été importé. Si le problème persiste, contactez nous directement.
+Si tout c'est bien passé, alors vous devriez avoir accès à la page d'accueil ici [http://127.0.0.1:8000/](http://127.0.0.1:8000/). En cas de problème, vérifiez les configurations de la base données et assurez-vous que le fichier de la base de données a bien été importé. Si le problème persiste, contactez-nous directement.
 
 ### 📁 Serveur CDN NodeJS - RESAC (optionel)
 
-L'utilisation du serveur CDN n'est pas obligatoire, cependant son utilisation en local comme en production permet d'augmenter le temps de reponse du serveur, ce qui est très intéressant, mais attention, **son utilisation exige une grande attention car les fichiers statiques qui sont sur le serveur CDN et ceux sur le serveur web doivent toujours être les mêmes !**
+L'utilisation du serveur CDN n'est pas obligatoire, cependant son utilisation en local comme en production permet d'augmenter le temps de réponse du serveur, ce qui est très intéressant, mais attention, **son utilisation exige une grande attention car les fichiers statiques qui sont sur le serveur CDN et ceux sur le serveur web doivent toujours être les mêmes !**
 
 De plus, il n'y pas encore de documentation sur son utilisation. Soyez donc conscient de ce que vous faites avant de l'utiliser.
 
@@ -94,7 +97,7 @@ Placer vous dans le dossier parent du projet puis exécuter la commande
 ```
 git clone https://github.com/jdjebi/RESAC-CDN.git
 ```
-Une fois le téléchargement terminé, installer les depédances
+Une fois le téléchargement terminé, installer les dépendances
 ```
 cd "RESAC-CDN"
 npm install
