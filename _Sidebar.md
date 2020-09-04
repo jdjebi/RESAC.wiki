@@ -2,4 +2,4 @@
 
 * [🏠 Général](https://github.com/jdjebi/RESAC/wiki)
 * [🏁 Guide d'installation](https://github.com/jdjebi/RESAC/wiki/Guide-d'installation)
-* [🏁 Guide du développeur](https://github.com/jdjebi/RESAC/wiki/Guide-du-d%C3%A9veloppeur)
+* [🏗 Guide du développeur](https://github.com/jdjebi/RESAC/wiki/Guide-du-d%C3%A9veloppeur)
