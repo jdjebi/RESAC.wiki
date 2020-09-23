@@ -19,7 +19,7 @@ Dans la pratique vous disposez de plusieurs helpers pour charger les fichiers st
 ```
 asset('<path>') # Helper fournit par Laravel
 
-cdn_asset('<path>') # Retourne l'url sur pointant le serveur cdn s'il est activé sinon retourne l'url fournit par `asset`
+cdn_asset('<path>') # Retourne l'url pointant sur le serveur cdn s'il est activé sinon retourne l'url fournit par `asset`
 
 web_asset('<path>','<url>') # Retourne l'url précisée en production ou l'url fournit par `asset('<path>')` en local
 
