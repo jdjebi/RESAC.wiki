@@ -8,7 +8,9 @@ Le guide abordera points suivant :
 * Templates
 * Controllers
 * Routes
-* *Middlewares (en redaction)*
+* *Middlewares*
+* Gestion des titres de pages
+* Models
 
 ## Fichiers statiques
 
