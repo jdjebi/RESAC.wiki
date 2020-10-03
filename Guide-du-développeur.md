@@ -9,8 +9,8 @@ Le guide abordera points suivant :
 * Controllers
 * Routes
 * *Middlewares*
-* Gestion des titres de pages
-* Models
+* *Gestion des titres de pages*
+* *Models*
 
 ## Fichiers statiques
 
