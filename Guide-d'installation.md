@@ -55,7 +55,7 @@ Passons à la configuration.
 
 #### Configuration
 
-1. Créer une base de données et importer y le fichier `database/local_database/db_v1.sql`. En effet, pour des raisons de conformité entre les différentes branches du projet et pour eviter les erreurs de migrations, n'utilisez pas la commande `php artisan migrate` avant d'avoir importé le fichier de la base de données.
+1. Créer une base de données et importer y le fichier `database/local_database/db_v2.sql`. En effet, pour des raisons de conformité entre les différentes branches du projet et pour eviter les erreurs de migrations, n'utilisez pas la commande `php artisan migrate` avant d'avoir importé le fichier de la base de données.
 
 2. Créer un fichier `.env` à partir du fichier `.env.example` (vous pouvez simplement le renommer)
 
