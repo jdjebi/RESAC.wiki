@@ -13,4 +13,5 @@ Depuis sa version 5.0 (Celle de code source), RESAC intègre un système lui per
 L’application utilise Laragon avec MySQL comme base de données, Mailstrap comme serveur de mails. Elle peut être couplée avec son serveur CDN local(recommandé), [RESAC CDN](https://github.com/jdjebi/RESAC-CDN). Par défaut, l'utilisation du serveur CDN n'est pas activée.
 
 ### En production
+
 L’application est hébergée sur Heroku. Elle utilise JawsDB MySQL comme base de données et Dropbox comme serveur de stockage de fichiers (Photo de profil) et Google (smtp.google.com) comme serveur de mails. Concernant le serveur CDN, il est aussi hébergé sur Heroku et est utilisé par défaut.

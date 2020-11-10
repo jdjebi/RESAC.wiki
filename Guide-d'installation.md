@@ -7,6 +7,7 @@ Consulter la page de la [Généralité](https://github.com/jdjebi/RESAC/wiki) po
 Pour installer RESAC il est impératif d’avoir :
 
 * Un environnement de développement PHP intégrant :
+  
   * Un SBGD MySQL
   * PHP >= 7.2.5
 
@@ -17,6 +18,7 @@ Pour installer RESAC il est impératif d’avoir :
 **NB: Nous recommandons l'utilisation de [Laragon](https://laragon.org/) (avec PhpMyAdmin) ou [WampServer](https://www.wampserver.com/) comme environnement de développement PHP.**
 
 ## Installation & configuration
+
 1. Serveur PHP - RESAC 
 2. Serveur CDN - RESAC CDN
 
@@ -37,9 +39,10 @@ cd RESAC
 └── ...
 ```
 
-### 🌍 Serveur Web PHP - RESAC 
+### 🌍 Serveur Web PHP - RESAC
 
 Placer vous dans le dossier parent du projet puis exécuter la commande
+
 ```
 git clone https://github.com/jdjebi/RESAC.git
 ```
@@ -47,10 +50,12 @@ git clone https://github.com/jdjebi/RESAC.git
 **NB: Eviter de travailler sur la branche `master` car c'est elle qui est utilisée pour les déploiements. Assurer vous donc de travailler sur une branche.**
 
 Une fois le téléchargement terminé, installer les dépendances PHP
+
 ```
 cd RESAC
 composer install
 ```
+
 Passons à la configuration.
 
 #### Configuration
@@ -60,23 +65,27 @@ Passons à la configuration.
 2. Créer un fichier `.env` à partir du fichier `.env.example` (vous pouvez simplement le renommer)
 
 3. Configurer les accès à votre base de données. 
-```md
-DB_DATABASE=<nom base de données>
-DB_USERNAME=root
-DB_PASSWORD=
-```
+   
+   ```md
+   DB_DATABASE=<nom base de données>
+   DB_USERNAME=root
+   DB_PASSWORD=
+   ```
+
 4. Si vous souhaitez utiliser la fonctionnalité du mot de passe oublié, configurer les accès à votre compte Mailtrap
-```md
-MAIL_DRIVER=smtp
-MAIL_HOST=smtp.mailtrap.io
-MAIL_PORT=2525
-MAIL_USERNAME=
-MAIL_PASSWORD=
-```
+   
+   ```md
+   MAIL_DRIVER=smtp
+   MAIL_HOST=smtp.mailtrap.io
+   MAIL_PORT=2525
+   MAIL_USERNAME=
+   MAIL_PASSWORD=
+   ```
 
 NB: Vous pouvez ignorer les autres configurations. Elles ne sont pas toutes indispensables pour lancer le serveur.
 
 #### Lancement du serveur
+
 La configuration étant terminée vous pouvez démarrer le serveur web en lançant la commande ci-dessous :
 
 ```
@@ -94,19 +103,24 @@ De plus, il n'y pas encore de documentation sur son utilisation. Soyez donc cons
 #### Installation
 
 Placer vous dans le dossier parent du projet puis exécuter la commande
+
 ```
 git clone https://github.com/jdjebi/RESAC-CDN.git
 ```
+
 Une fois le téléchargement terminé, installer les dépendances
+
 ```
 cd "RESAC-CDN"
 npm install
 ```
 
 #### Lancement du serveur
+
 ```
 npm start
 ```
+
 Le serveur sera disponible à cette adresse [http://localhost:3800](http://localhost:3800)
 
 #### Configuration
@@ -121,6 +135,7 @@ RESAC_CDN_HOST=http://localhost:3800
 `RESAC_CDN_HOST` est l'adresse qui sera utilisée. Dans notre cas on utilise notre serveur local, qui a pour adresse `http://localhost:3800` par défaut.
 
 Avec cette configuration, RESAC va fixer la recherche des fichiers statiques comme suite:
+
 ```
 GET http://localhost:3800/css/resac/resac.css # Avec CDN
 
@@ -132,6 +147,7 @@ GET http://localhost:8000/asset/css/resac/resac.css # Sans CDN
 On ne s'étendra pas sur le sujet, mais dans la pratique seul les fichiers chargés à l'aide de la fonction `cdn_asset("<path>")` seront recherchés sur le serveur CDN.
 
 #### Conseil d'usage
+
 Lancer toujours le serveur CDN avant le serveur web.
 
 ***

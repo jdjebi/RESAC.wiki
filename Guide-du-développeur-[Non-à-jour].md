@@ -24,7 +24,6 @@ asset('<path>') # Helper fournit par Laravel
 cdn_asset('<path>') # Retourne l'url pointant sur le serveur cdn s'il est activé sinon retourne l'url fournit par `asset`
 
 web_asset('<path>','<url>') # Retourne l'url précisée en production ou l'url fournit par `asset('<path>')` en local
-
 ```
 
 ## Templates
@@ -34,7 +33,6 @@ Les templates de l'applications principales se trouvent dans le dossier `ressour
 Si vous voulez créer un template pour l'application principale, assurer vous de respecter cette structure :
 
 ```blade
-
 @extends('app.page')
 
 @section('extras_style')
@@ -48,7 +46,6 @@ Si vous voulez créer un template pour l'application principale, assurer vous de
 @section('scripts')
   {{-- Pour scripts spécifique à la page à inclure en fin de la balise <body> --}}
 @endsection
-
 ```
 
 *NB: Nous vous recommandons de créer un dossier pour contenir votre template et ses partitions*
@@ -71,7 +68,7 @@ class PageController extends Controller
     {
 
       $user =  UserAuth();
-    
+
       $title = "Titre page"; // Optionel
 
       return view('app.page',[
@@ -84,7 +81,6 @@ class PageController extends Controller
 }
 
 ?>
-
 ```
 
 ## Routes
@@ -113,7 +109,6 @@ Route::namespace('admin')->group(function () {
     });
   });
 });
-
 ```
 
 ***
