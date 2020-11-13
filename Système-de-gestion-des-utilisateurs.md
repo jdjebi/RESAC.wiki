@@ -4,7 +4,7 @@
 
 Le système de gestion des utilisateurs permet de gérer l'ensemble des utilisateurs de RESAC de la création du compte jusqu'à sa suppression. Il comprend:
 
-- [Un module de création de comptes](https://github.com/jdjebi/RESAC/wiki/Système-de-gestion-des-utilisateurs2.md)
+- [Un module de création de comptes](https://github.com/jdjebi/RESAC/wiki/Syst%C3%A8me-de-gestion-des-utilisateurs#module-de-cr%C3%A9ation-de-comptes)
 
 - [Un système d'authentification](https://github.com/jdjebi/RESAC/wiki/Système-d'authentification)
 
