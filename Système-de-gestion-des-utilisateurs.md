@@ -48,12 +48,47 @@ RESAC compte deux groupes d'utilisateurs, les membres de l'équipes et les membr
 
 ## Modèle utilisateur
 
-| Attributs | Type | Valeur par défaut | Description                  |
-| --------- | ---- | ----------------- | ---------------------------- |
-| id        | int  | NULL              | Identifiant de l'utilisateur |
-|           |      |                   |                              |
-|           |      |                   |                              |
-|           |      |                   |                              |
-|           |      |                   |                              |
+Ci-dessous la tableau du modèle utilisateur:
+
+| Attributs                      | Type                     | Valeur par défaut | Description                                |
+| ------------------------------ | ------------------------ | ----------------- | ------------------------------------------ |
+| id                             | bigint                   | None              | Identifiant                                |
+| <u>*username*</u>              | varchar                  | NULL              | Nom utilisateur [Laravel]                  |
+| nom                            | varchar                  | NULL              | Nom de famille de l'utilisateur            |
+| prenom                         | varchar                  | NULL              | Prenoms de l'utilisateur                   |
+| email                          | varchar                  | NULL              | Adresse E-mail de l'utilisateur            |
+| pays                           | varchar                  | NULL              | Pays de l'utilisateur                      |
+| numero                         | varchar                  | NULL              | Numéro de l'utilisateur                    |
+| password                       | varchar                  | NULL              | Mot de passe de l'utilisateur [Laravel]    |
+| <u>*active*</u>                | tinyint                  | 0                 | indice d'activation de compte              |
+| date_inscription               | datetime                 | CURRENT_TIMESTAMP | Date d'inscription                         |
+| ville                          | varchar                  | NULL              | Ville courante de l'utilisateur            |
+| commune                        | varchar                  | NULL              | Ville courante de l'utilisateur            |
+| promo1                         | varchar                  | NULL              | Année de début au LCA                      |
+| promo2                         | varchar                  | NULL              | Année de fin au LCA                        |
+| emploi                         | varchar                  | NULL              | Emploi courant                             |
+| universite                     | varchar                  | NULL              | Université courante                        |
+| **is_staff**                   | <mark>**tinyint**</mark> | 0                 | indice d'accès à l'administration          |
+| staff_role                     | varchar                  | member            | label de rôle de l'utilisateur             |
+| **<mark>is_superadmin</mark>** | **<mark>tinyint</mark>** | 0                 | indice de compte super administrateur      |
+| remember_token                 | varchar                  | varchar           | Token de conservasion de session [Laravel] |
+| created_at                     | timestamp                | NULL              | Date de création du modèle [Laravel]       |
+| updated_at                     | timestamp                | NULL              | Date de mise à jour de compte [Laravel]    |
+| version                        | int                      | <mark>3</mark>    | Version du compte                          |
+| photo                          | varchar                  | NULL              | Photo de l'ulisateur                       |
+
+Les attributs <u>*username*</u> et *<u>active</u>* ne sont pas utilisés pour l'instant. En particulier, l'attribut active n'est pas utilisé car RESAC ne dispose pas encore d'une système d'activation de compte.
 
 ## Versionnage des comptes
+
+Le versionnage des comptes permet d'appliquer une mise à jour sur le compte d'utilisateur lors d'une connexion si la version de son compte est inférieure à celle du système.
+
+## Version 3
+
+- Ajout de rôle membre si l'utilisateur n'a pas de rôle
+
+## Version 2
+
+- Mise à jour de hashage du mot de passe. Migration vers le hashage proposé par Laravel.
+
+La constante de versionnage se trouvent dans le `app\Resac\Defines.php` fichier. Elle utilisée lors de l'inscription du premier utilisateur pour lui donner la version courante.
