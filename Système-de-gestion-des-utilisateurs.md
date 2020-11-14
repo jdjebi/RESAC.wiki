@@ -14,8 +14,46 @@ Ce wiki concerne principalement les éléments de base liés à un utilisateur d
 
 ## Types d'utilisateur
 
+RESAC compte deux groupes d'utilisateurs, les membres de l'équipes et les membres ordinaires. Les membres de l'équipe sont des utilisateurs qui ont la possibilité d'accéder aux ressources de l'administration tandis que les l'autres ne le peuvent pas:
+
+- **Membres ordinaire**
+  
+  - **Visiteur**
+    
+    C'est l'utilisateur non inscris.
+  
+  - **Membre**
+    
+    C'est l'utilisateur inscris.
+
+- **Membres de l'équipe**
+  
+  - **Modédrateur**
+    
+    Gère les utilisateurs et les publications.
+  
+  - **Développeur**
+    
+    Gère la partie technique de RESAC.
+  
+  - **Administrateur**
+    
+    Gère la plateforme dans son ensemble.
+  
+  - **Super Administrateur**
+    
+    Controle la plateforme totalement.
+
 ## Module de création de comptes
 
 ## Modèle utilisateur
+
+| Attributs | Type | Valeur par défaut | Description                  |
+| --------- | ---- | ----------------- | ---------------------------- |
+| id        | int  | NULL              | Identifiant de l'utilisateur |
+|           |      |                   |                              |
+|           |      |                   |                              |
+|           |      |                   |                              |
+|           |      |                   |                              |
 
 ## Versionnage des comptes
