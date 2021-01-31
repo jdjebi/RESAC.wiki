@@ -5,4 +5,4 @@
 - [🏗 Guide du développeur](https://github.com/jdjebi/RESAC/wiki/Guide-du-d%C3%A9veloppeur-%5BNon-%C3%A0-jour%5D)
 - [Système de gestion des utilisateurs](https://github.com/jdjebi/RESAC/wiki/Système-de-gestion-des-utilisateurs)
 - [Système d'authentification](https://github.com/jdjebi/RESAC/wiki/Système-d'authentification)
-- [Système de rôles et permissions](https://github.com/jdjebi/RESAC/wiki/Système-d'authentification)
+- [Système de rôles et permissions](https://github.com/jdjebi/RESAC/wiki/Système-de-rôles-et-permissions)
