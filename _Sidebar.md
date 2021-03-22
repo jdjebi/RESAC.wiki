@@ -6,3 +6,5 @@
 - [Système de gestion des utilisateurs](https://github.com/jdjebi/RESAC/wiki/Système-de-gestion-des-utilisateurs)
   - [Système d'authentification](https://github.com/jdjebi/RESAC/wiki/Système-d'authentification)
   - [Système de rôles et permissions](https://github.com/jdjebi/RESAC/wiki/Système-de-rôles-et-permissions)
+- Modules
+- [Suggestions](https://github.com/jdjebi/RESAC/wiki/Suggestions)
