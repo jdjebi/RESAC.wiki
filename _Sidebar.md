@@ -11,4 +11,6 @@
 - [Interfaces]()
   - [Application]()
     - [Actualités]()
+    - [Composants]()
+      - [Naviguation latérale gauche]()
 
