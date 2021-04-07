@@ -13,4 +13,5 @@
     - [Actualités](https://github.com/jdjebi/RESAC/wiki/5.3.1---Page-des-actualit%C3%A9s)
     - Composants
       - [Naviguation latérale gauche](https://github.com/jdjebi/RESAC/wiki/5.3.1---Naviguation-lat%C3%A9rale-gauche)
+      - [Barre des tâches mobile]()
 
