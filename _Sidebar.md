@@ -12,5 +12,5 @@
   - [Application]()
     - [Actualités]()
     - [Composants]()
-      - [Naviguation latérale gauche]()
+      - [Naviguation latérale gauche](https://github.com/jdjebi/RESAC/wiki/5.3.1---Naviguation-lat%C3%A9rale-gauche)
 
