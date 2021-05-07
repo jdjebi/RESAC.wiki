@@ -8,8 +8,8 @@ Le guide abordera points suivant :
 * Templates
 * Controllers
 * Routes
-* *Middlewares*
-* *Gestion des titres de pages*
+* Middlewares
+* Gestion des titres de pages
 * *Models*
 
 ## Fichiers statiques
@@ -114,3 +114,40 @@ Route::namespace('admin')->group(function () {
 ***
 
 *Le guide est toujours en cours de rédaction cependant toutes remarques ou suggestions sont les biens venues*
+
+## Middlewares
+
+Ajoutez les middlewares que vous souhaitez créer dans un dossier `app\Http\Middleware\Resac\extension`. Après validation de ces derniers ils seront intégrés aux dossiers principaux.
+
+## Gestion des titres de pages
+
+Le code de gestion des titres de page est le suivant:
+``` blade
+<title>
+      @if(isset($title))
+        {{ $title }}
+      @elseif(isset($title2))
+        RESAC - {{ $title2 }}
+      @else
+        RESAC
+      @endif
+</title>
+```
+Par défaut le titre de toutes les pages est RESAC.
+``` php
+return view("app.page",[]); // Le titre sera "RESAC"
+``` 
+
+Pour avoir un titre personnaliser envoyez à la vue une clée `$title`.
+``` php
+return view("app.page",['title' => "Ma page",]); // Le titre sera "Ma page"
+``` 
+
+Pour avoir un titre RESAC - <titre page> envoyez à la vue une clée `$title2`.
+``` php
+return view("app.page",['title2' => "Ma page",]); // Le titre sera "RESAC - Ma page"
+``` 
+
+## Models
+
+Ajoutez les middlewares que vous souhaitez créer dans un dossier `app\Models\extention`. Après validation de ces derniers ils seront intégrés au dossier `app\Models`.
