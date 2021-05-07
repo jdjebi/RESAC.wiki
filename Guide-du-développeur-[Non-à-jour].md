@@ -10,7 +10,7 @@ Le guide abordera points suivant :
 * Routes
 * Middlewares
 * Gestion des titres de pages
-* *Models*
+* Models
 
 ## Fichiers statiques
 
