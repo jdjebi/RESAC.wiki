@@ -4,7 +4,7 @@
 
 RESAC est une application web basée sur le Framework PHP Laravel et partiellement sur les librairies javascript Vue.js et JQuery. Son interface graphique est basée sur la version 4.4.1 de Bootstrap avec une surcouche CSS pour des rendus spécifiques. Il est a noté que l’application possède son propre Framework PHP, développé pour étendre les capacités de Laravel et pour assurer la disponibilité de certaines fonctionnalités qui sont très spécifiques au projet.
 
-Depuis sa version 5.0 (Celle de code source), RESAC intègre un système lui permettant d'interagir avec un serveur CDN pour le chargement des ressources statiques. Par défaut, RESAC utilise son propre serveur CDN, [RESAC CDN](https://github.com/jdjebi/RESAC-CDN) utilisable en local et en production. 
+Depuis sa version 5.0 (Celle du code source), RESAC intègre un système lui permettant d'interagir avec un serveur CDN pour le chargement des ressources statiques. Par défaut, RESAC utilise son propre serveur CDN, [RESAC CDN](https://github.com/jdjebi/RESAC-CDN) utilisable en local et en production. 
 
 ## Environnement de développement
 
