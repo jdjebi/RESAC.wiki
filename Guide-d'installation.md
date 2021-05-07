@@ -49,30 +49,37 @@ git clone https://github.com/jdjebi/RESAC.git
 
 **NB: Eviter de travailler sur la branche `master` car c'est elle qui est utilisée pour les déploiements. Assurer vous donc de travailler sur une branche.**
 
-Une fois le téléchargement terminé, installer les dépendances PHP
+Une fois le téléchargement terminé, installer les dépendances PHP et exécutez un `composer dump-auload`
 
 ```
 cd RESAC
 composer install
+composer dump-autoload
 ```
 
 Passons à la configuration.
 
 #### Configuration
 
-1. Créer une base de données et importer y le fichier `database/local_database/db_v2.sql`. En effet, pour des raisons de conformité entre les différentes branches du projet et pour eviter les erreurs de migrations, n'utilisez pas la commande `php artisan migrate` avant d'avoir importé le fichier de la base de données.
 
-2. Créer un fichier `.env` à partir du fichier `.env.example` (vous pouvez simplement le renommer)
+1. Créer une base de données (Par défaut RESAC WEB en local est configuré pour utiliser une base de données du nom de `youniti`)
 
-3. Configurer les accès à votre base de données. 
+2. Créer la table de la base de données
+
+Vous avez deux options:
+
+- Importer le fichier `database/local_database/db_v3.sql` dans votre de données, cela chargera toutes les tables principales mais ne prend pas en compte les derniers changements (Non recommandé)
+- Exécuter la commande `php artisan migrate`, Cette méthode est plus souple car elle prend en charge les changements les plus récents (Très recommandé)
+
+3. Configurer les accès à votre base de données dans fichier `.env` à la racine du projet. 
    
    ```md
-   DB_DATABASE=<nom base de données>
+   DB_DATABASE=<nom base de données> // youniti par défaut
    DB_USERNAME=root
    DB_PASSWORD=
    ```
 
-4. Si vous souhaitez utiliser la fonctionnalité du mot de passe oublié, configurer les accès à votre compte Mailtrap
+4. Si vous souhaitez utiliser la fonctionnalité du mot de passe oublié, configurer les accès à d'un compte Mailtrap
    
    ```md
    MAIL_DRIVER=smtp
@@ -81,8 +88,11 @@ Passons à la configuration.
    MAIL_USERNAME=
    MAIL_PASSWORD=
    ```
+5. Exécuter la commande `php artisan db:seed` pour charger données en rapport avec le système de rôle et permission
 
-NB: Vous pouvez ignorer les autres configurations. Elles ne sont pas toutes indispensables pour lancer le serveur.
+A ce stade vous pouvez démarrer le serveur !
+
+**NB:** Vous pouvez ignorer les autres configurations. Elles ne sont pas toutes indispensables pour lancer le serveur.
 
 #### Lancement du serveur
 
@@ -92,7 +102,7 @@ La configuration étant terminée vous pouvez démarrer le serveur web en lança
 php artisan serve
 ```
 
-Si tout c'est bien passé, alors vous devriez avoir accès à la page d'accueil ici [http://127.0.0.1:8000/](http://127.0.0.1:8000/). En cas de problème, vérifiez les configurations de la base données et assurez-vous que le fichier de la base de données a bien été importé. Si le problème persiste, contactez-nous directement.
+Si tout c'est bien passé, alors vous devriez avoir accès à la page d'accueil ici [http://127.0.0.1:8000/](http://127.0.0.1:8000/). En cas de problème, vérifiez les configurations de la base données. Si le problème persiste, contactez-nous directement.
 
 ### 📁 Serveur CDN NodeJS - RESAC (optionel)
 
