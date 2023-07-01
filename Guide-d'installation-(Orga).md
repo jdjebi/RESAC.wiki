@@ -106,7 +106,7 @@ Si tout c'est bien passé, alors vous devriez avoir accès à la page d'accueil 
 
 #### Problème avec la connexion à la base de données
 
-Au cas où la connexion avec votre base de données ne fonctionne pas, assurez vous dans un premier temps que votre serveur MySQL est bien lancé. Si la connexion ne fonctionne toujours pas, essayez de vérifier le fichier `.env` à la racine et le fichier `src\init.php`. Assurez vous que les valeurs de la variables `DB_DATABASE` dans `.env` et `$dbname = env("DB_DATABASE","<nom base de données>");` dans `src\init.php` soient les mêmes. Si les valeurs sont différentes cela signifie que vous devez changer les valuations de sortes que les noms soient les mêmes. En effet, il arrive que la fonction `env` ne charge pas les variables d'environnement depuis le fichier `.env`.
+Au cas où la connexion avec votre base de données ne fonctionne pas, assurez vous dans un premier temps que votre serveur MySQL est bien lancé. Si la connexion ne fonctionne toujours pas, essayez de vérifier le fichier `.env` à la racine et le fichier `src\bootstrap.php`. Assurez vous que les valeurs de la variables `DB_DATABASE` dans `.env` et `$dbname = env("DB_DATABASE","<nom base de données>");` dans `src\bootstrap.php` soient les mêmes. Si les valeurs sont différentes cela signifie que vous devez changer les valuations de sortes que les noms soient les mêmes. En effet, il arrive que la fonction `env` ne charge pas les variables d'environnement depuis le fichier `.env`.
 
 ### 📁 Serveur CDN NodeJS - RESAC (optionel)
 
