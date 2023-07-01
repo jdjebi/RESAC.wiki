@@ -9,7 +9,7 @@ Pour installer RESAC il est impératif d’avoir :
 * Un environnement de développement PHP intégrant :
   
   * Un SBGD MySQL
-  * PHP >= 7.2.5
+  * PHP >= 8.0
 
 * [Composer](https://getcomposer.org/) - Pour la gestion des dépendances PHP
 
