@@ -34,7 +34,7 @@ cd RESAC
 ```
 .
 ├── RESAC              # Dossier du projet
-│   ├── RESAC          # Dossier du serveur web     
+│   ├── RESAC-BACKEND  # Dossier du serveur web     
 │   └── RESAC-CDN      # Dossier du serveur CDN
 └── ...
 ```
