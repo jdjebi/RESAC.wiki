@@ -49,7 +49,7 @@ git clone https://github.com/RESAC-WEB/RESAC-BACKEND.git
 
 **NB: Eviter de travailler sur la branche `master` car c'est elle qui est utilisée pour les déploiements. Assurer vous donc de travailler sur une branche.**
 
-Une fois le téléchargement terminé, installer les dépendances PHP et exécutez un `composer dump-auload`
+Une fois le téléchargement terminé, installer les dépendances PHP et exécutez un `composer dump-auload`. Assurez vous d'avoir installer composer avant d'exécuter les commandes ci-dessous. [Télécharger composer ici](https://getcomposer.org/download/).
 
 ```
 cd RESAC
