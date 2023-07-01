@@ -104,6 +104,10 @@ php artisan serve
 
 Si tout c'est bien passé, alors vous devriez avoir accès à la page d'accueil ici [http://127.0.0.1:8000/](http://127.0.0.1:8000/). En cas de problème, vérifiez les configurations de la base données. Si le problème persiste, contactez-nous directement.
 
+#### Problème avec la connexion à la base de données
+
+Au cas où la connexion avec votre base de données ne fonctionne pas, assurez vous dans un premier temps que votre serveur MySQL est bien lancé. Si la connexion ne fonctionne toujours pas, essayez de vérifier le fichier `.env` à la racine et le fichier `src\init.php`. Assurez vous que les valeurs de la variables `DB_DATABASE` dans `.env` et `$dbname = env("DB_DATABASE","<nom base de données>");` dans `src\init.php` soient les mêmes. Si les valeurs sont différentes cela signifie que vous devez changer les valuations de sortes que les noms soient les mêmes. En effet, il arrive que la fonction `env` ne charge pas les variables d'environnement depuis le fichier `.env`.
+
 ### 📁 Serveur CDN NodeJS - RESAC (optionel)
 
 L'utilisation du serveur CDN n'est pas obligatoire, cependant son utilisation en local comme en production permet d'augmenter le temps de réponse du serveur, ce qui est très intéressant, mais attention, **son utilisation exige une grande attention car les fichiers statiques qui sont sur le serveur CDN et ceux sur le serveur web doivent toujours être les mêmes !**
