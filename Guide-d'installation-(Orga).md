@@ -44,7 +44,7 @@ cd RESAC
 Placer vous dans le dossier parent du projet puis exécuter la commande
 
 ```
-git clone https://github.com/jdjebi/RESAC.git
+git clone https://github.com/RESAC-WEB/RESAC-BACKEND.git
 ```
 
 **NB: Eviter de travailler sur la branche `master` car c'est elle qui est utilisée pour les déploiements. Assurer vous donc de travailler sur une branche.**
